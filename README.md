@@ -11,6 +11,6 @@
 然后`chmod +x Always Love Linux.sh`
 `./Always Love Linux.sh`即可运行！
 ##### 琐事
-我其实并不会markdown,但还是写出来了，得益于https://www.toolhelper.cn/Code/Markdown的帮助
+我其实并不会markdown,但还是写出来了，得益于https://www.toolhelper.cn/Code/Markdown
 这可不是什么应用商店，是一种工具类脚本（其实也和应用商店没差）
 >“Bad programmers worry about the code. Good programmers worry about data structures and their relationships.” （低水平程序员总在考虑代码，高水平程序员总在考虑数据结构及其之间的关系
