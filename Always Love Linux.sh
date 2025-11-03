@@ -402,7 +402,7 @@ install_baota() {
 # 显示菜单
 show_menu() {
     echo
-    echo -e "${PURPLE}Alway-Love-Linux${NC}"
+    echo -e "${PURPLE}Always-Love-Linux${NC}"
     echo -e "${CYAN}设备类型: $DEVICE_TYPE${NC}"
     echo -e "${CYAN}发行版: $DISTRO${NC}"
     echo "1. 更换镜像源"
